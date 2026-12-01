@@ -4,7 +4,7 @@
 
 I came to development from operations and marketing, not the other way around. As an operations lead I automated payroll, reporting and team check-ins for a business that ran almost entirely by hand, and I've run marketing campaigns for UNICEF's water and sanitation program. So I start with the problem a business actually has, then build the smallest thing that fixes it.
 
-I work solo with modern AI tooling instead of a large team, which keeps projects fast and budgets reasonable.
+I work solo with modern AI tooling instead of a large team, which keeps projects fast and budgets reasonable. And I'm not new to client work: I've earned **over $200K on Upwork** delivering projects for clients.
 
 ### What I build
 
